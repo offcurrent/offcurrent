@@ -1,40 +1,25 @@
-<h1>Hi, I'm Josh! <br/>Aspiring IT/Cybersecurity Professional</h1>
+# Cybersecurity Portfolio
 
-<h2>👨‍💻 Software Development Projects:</h2>
+Welcome to my cybersecurity portfolio! This is where I keep my projects, labs, notes, and hands‑on work as I learn and grow in the field.
 
-- <b>PowerShell</b>
-  - Coming Soon
-- <b>Python</b>
-  - Coming Soon
+## About Me
+I'm currently studying cybersecurity and building practical skills in:
+- Network security
+- Incident response
+- Threat analysis
+- Linux and command-line tools
+- Security fundamentals
 
+## What You'll Find Here
+- **Labs & Exercises** — write-ups, screenshots, and summaries of what I learned  
+- **Projects** — small investigations, scripts, or security tasks  
+- **Notes** — key concepts from courses and practice  
+- **Tools I've Used** — Wireshark, Linux, IDS tools, etc.
 
-<h2>📜 Certifications</h2>
+## Featured Work
+- *Add your first project here once you upload something!*
 
-- Coming Soon
-
-
-<h2>🎓 I’m currently working on ...</h2>
-
-- BS in I.T. from WGU - Target graduation date: Dec '25
-
-
-<h2> 🤳 Connect with me:</h2>
-
-[<img align="left" alt="JoshBoatwright | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-
-[linkedin]: https://linkedin.com/in/joshua-boatwright-b9966388
-
-<!--
-**Joshpit87/joshpit87** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact
+Feel free to connect or reach out:
+- LinkedIn: *TBD*
+- Email: *TBD*
