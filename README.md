@@ -1,25 +1,29 @@
 # Cybersecurity Portfolio
 
-Welcome to my cybersecurity portfolio! This is where I keep my projects, labs, notes, and hands‑on work as I learn and grow in the field.
+Welcome to my cybersecurity portfolio!
 
-## About Me
-I'm currently studying cybersecurity and building practical skills in:
-- Network security
-- Incident response
-- Threat analysis
-- Linux and command-line tools
-- Security fundamentals
+I'm CompTIA Security+ certified (SY0-701) with a professional background in technical customer support, troubleshooting, and complex issue escalations.
 
-## What You'll Find Here
-- **Labs & Exercises** — write-ups, screenshots, and summaries of what I learned  
-- **Projects** — small investigations, scripts, or security tasks  
-- **Notes** — key concepts from courses and practice  
-- **Tools I've Used** — Wireshark, Linux, IDS tools, etc.
+My experience includes troubleshooting domain and DNS-related issues, email functionality, account access, and website-related problems, as well as collaborating with internal teams to resolve complex customer issues.
 
-## Featured Work
-- *Add your first project here once you upload something!*
+I'm now developing hands-on skills in cybersecurity and IT infrastructure through practical home labs and projects.
 
-## Contact
-Feel free to connect or reach out:
-- LinkedIn: *TBD*
-- Email: *TBD*
+# Current Learning Focus
+
+- Network security and troubleshooting
+- Linux administration and command-line tools
+- Identity and access management (IAM)
+- Security monitoring and incident investigation
+- Security fundamentals and best practices
+
+# Projects & Labs
+
+**Ubuntu SMB File Server Lab** (Coming soon)
+
+My first documented home lab will involve configuring an Ubuntu file server, managing user access and permissions, connecting from Windows, and exploring practical security controls.
+
+# About This Portfolio
+
+This GitHub profile will document my hands-on learning, including configurations, screenshots, troubleshooting notes, and lessons learned.
+
+My goal is to demonstrate practical skills while continuing to grow toward a career in cybersecurity and IT infrastructure.
