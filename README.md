@@ -10,17 +10,17 @@ I'm now developing hands-on skills in cybersecurity and IT infrastructure throug
 
 # Current Learning Focus
 
+- Security monitoring and incident investigation
+- Identity and access management (IAM)
 - Network security and troubleshooting
 - Linux administration and command-line tools
-- Identity and access management (IAM)
-- Security monitoring and incident investigation
 - Security fundamentals and best practices
 
 # Projects & Labs
 
-**Ubuntu SMB File Server Lab** (Coming soon)
+**[Ubuntu SMB File Server Lab](https://github.com/offcurrent/ubuntu-smb-file-server-lab)**
 
-My first documented home lab will involve configuring an Ubuntu file server, managing user access and permissions, connecting from Windows, and exploring practical security controls.
+I set up an Ubuntu file server that I could access from Windows. I tested that an authorized account could create a file, an account outside the allowed group was denied access, and file sharing still worked after I enabled the firewall.
 
 # About This Portfolio
 
